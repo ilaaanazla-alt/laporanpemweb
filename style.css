@@ -1,0 +1,125 @@
+body {
+    font-family: 'Times New Roman', Times, serif;
+    margin: 0;
+    padding: 20px;
+    background-color: #c9cccf;
+    color: #333;
+    transition: all 0.5s ease;
+}
+
+h1 {
+    text-align: center;
+    color: #2c3e50;
+    margin-bottom: 10px;
+}
+
+h2 {
+    text-align: center;
+    color: #555;
+    margin-bottom: 30px;
+}
+
+h3 {
+    cursor: pointer;
+    color: #1e90ff;
+    transition: color 0.3s ease;
+}
+
+h3:hover {
+    color: #0056b3;
+}
+
+p {
+    text-align: justify;
+    line-height: 1.6;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.konten {
+    background-color: rgb(254, 252, 252);
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+.konten:hover {
+    transform: scale(1.01);
+}
+
+button {
+    display: block;
+    margin: 0 auto 20px auto;
+    padding: 10px 20px;
+    background-color: #3498db;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #2980b9;
+}
+
+/* --- MODE BERANTAKAN --- */
+.berantakan {
+    background-color: rgb(233, 89, 31);
+    color: red;
+    font-family: "Comic Sans MS", cursive;
+}
+
+.berantakan h1, .berantakan h2, .berantakan h3 {
+    color: magenta;
+    text-shadow: 2px 2px 5px lime;
+}
+
+.berantakan .konten {
+    background-color: #ff99ff;
+    transform: rotate(1deg);
+    box-shadow: 5px 5px 10px red;
+}
+
+.berantakan button {
+    background-color: lime;
+    color: black;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+/* --- RESPONSIVE DESIGN (RWD) --- */
+@media (min-width: 1024px) {
+    .container {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 30px;
+    }
+}
+
+@media (max-width: 1023px) and (min-width: 600px) {
+    body {
+        font-size: 18px;
+    }
+}
+
+@media (max-width: 599px) {
+    body {
+        font-size: 20px;
+    }
+
+    button {
+        width: 100%;
+        padding: 15px;
+    }
+
+    .konten {
+        padding: 15px;
+    }
+}
